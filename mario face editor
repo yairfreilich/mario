@@ -6,7 +6,7 @@
     <title>Super Mario: Face-Maker Edition (20 Unique Worlds & Castles)</title>
     <style>
         * {
-            box-sizing: border-box;
+            box-sizing: boRder-box;
             touch-action: manipulation;
         }
         body {
@@ -527,14 +527,6 @@
 </div>
 
 <script>
-    let password = "itiel"
-    let input = prompt("enter password")
-
-    while(input != password){
-        input = prompt("wrong password. please try again:")
-    }
-
-    alert("correct password!")
     let videoStream = null;
     let playerData = { x: 100, y: 0, yVelocity: 0, isJumping: false, speed: 5 };
     let lives = 3;
